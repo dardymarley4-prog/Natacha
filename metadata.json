@@ -1,0 +1,6 @@
+{
+  "name": "NATACHA",
+  "description": "Studio de Poche DAW & Audio DSP de Niveau Professionnel avec Module IA Natacha",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
